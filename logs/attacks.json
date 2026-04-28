@@ -1,0 +1,5 @@
+{"timestamp": "2026-03-13T14:44:01.813482", "src_ip": "172.20.10.2", "src_port": 50343, "attack_type": "ssh_bruteforce", "details": {"username": "SSH-2.0-OpenSSH_for_Windows_9.5", "password": "", "attempt": 1}}
+{"timestamp": "2026-03-13T14:46:30.032121", "src_ip": "172.20.10.2", "src_port": 58257, "attack_type": "ssh_bruteforce", "details": {"username": "SSH-2.0-OpenSSH_7.9", "password": "", "attempt": 1}}
+{"timestamp": "2026-03-13T14:52:37.145823", "src_ip": "172.20.10.2", "src_port": 49308, "attack_type": "ssh_bruteforce", "details": {"username": "SSH-2.0-OpenSSH_for_Windows_9.5", "password": "", "attempt": 1}}
+{"timestamp": "2026-03-13T14:56:01.096533", "src_ip": "172.20.10.2", "src_port": 62603, "attack_type": "ssh_bruteforce", "details": {"username": "SSH-2.0-OpenSSH_for_Windows_9.5", "password": "", "attempt": 1}}
+{"timestamp": "2026-03-13T14:56:03.538475", "src_ip": "172.20.10.2", "src_port": 62609, "attack_type": "ssh_bruteforce", "details": {"username": "SSH-2.0-OpenSSH_for_Windows_9.5", "password": "", "attempt": 1}}

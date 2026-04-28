@@ -1,0 +1,31 @@
+# Close any current PowerShell
+# Open NEW PowerShell as Administrator
+
+# Go to your project (USE QUOTES!)
+cd "C:\Users\Asus\Desktop\CyberTrap 2.0"
+
+# Verify you're in the right place (should show the path)
+pwd
+
+# Activate virtual environment
+.\.venv\Scripts\Activate.ps1
+
+# Run CyberTrap
+python main.py
+
+dash board 
+
+http://172.20.10.2:5000
+
+
+# Test SSH to honeypot
+ssh fakeuser@172.20.10.2 -p 2222
+
+
+# Simulate a port scan (this should trigger detection)
+Test-NetConnection -ComputerName 172.20.10.2 -Port 80
+Test-NetConnection -ComputerName 172.20.10.2 -Port 22
+Test-NetConnection -ComputerName 172.20.10.2 -Port 443
+
+
+
